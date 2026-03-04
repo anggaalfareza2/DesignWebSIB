@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NF Academy - DataTable</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container mt-3">
+      <!-- Header dengan Carousel -->
+      <header class="header mb-4">
+        <div id="bannerCarousel" class="carousel slide" data-bs-ride="carousel">
+          <!-- ... carousel items ... -->
+        </div>
+      </header>
+
+      <!-- Navigation Menu -->
+      <nav class="navbar navbar-expand-lg bg-light mb-4 rounded">
+        <!-- ... navbar ... -->
+      </nav>
+
+      <!-- Main Content Area -->
+      <div class="row g-4">
+        <!-- Main Content (DataTable) -->
+        <main class="col-md-8">
+          <div class="content">
+            <h2 class="mb-4">Data Mahasiswa</h2>
+            <table id="mahasiswaTable" class="table table-striped table-bordered" style="width:100%">
+              <thead>
+                <tr>
+                  <th>No</th>
+                  <th>NIM</th>
+                  <th>Nama</th>
+                  <th>Program Studi</th>
+                  <th>Semester</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>2023081001</td>
+                  <td>Ahmad Fauzi</td>
+                  <td>Teknik Informatika</td>
+                  <td>4</td>
+                  <td>Aktif</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>2023081002</td>
+                  <td>Budi Santoso</td>
+                  <td>Sistem Informasi</td>
+                  <td>4</td>
+                  <td>Aktif</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>2023081003</td>
+                  <td>Citra Dewi</td>
+                  <td>Teknik Informatika</td>
+                  <td>4</td>
+                  <td>Aktif</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td>2023081004</td>
+                  <td>Dian Purnama</td>
+                  <td>Sistem Informasi</td>
+                  <td>4</td>
+                  <td>Aktif</td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td>2023081005</td>
+                  <td>Eko Prasetyo</td>
+                  <td>Teknik Komputer</td>
+                  <td>4</td>
+                  <td>Aktif</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </main>
+
+
+
+      <!-- Footer -->
+      <footer class="footer mt-4">
+        <!-- ... footer ... -->
+      </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.7.0.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      $(document).ready(function() {
+        $('#mahasiswaTable').DataTable();
+      });
+    </script>
+  </body>
+</html>
