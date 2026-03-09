@@ -1,0 +1,3 @@
+Nama = Angga Alfareza
+Nim = 0110223185
+Kampus = STTNF
